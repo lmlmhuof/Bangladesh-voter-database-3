@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:and"]={"ando":[61449]};

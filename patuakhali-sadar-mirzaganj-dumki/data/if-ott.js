@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ott"]={"ottaro":[147283]};

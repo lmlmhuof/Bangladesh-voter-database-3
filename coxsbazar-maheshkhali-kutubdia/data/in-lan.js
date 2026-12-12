@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lan"]={"lani":[119915],"langkachingo":[356598,17014],"langkochino":[363185],"lanu":[373585],"langka":[373664],"lanukhingo":[373701],"lanuchingo":[373770],"lanengo":[373928],"langolango":[374260]};

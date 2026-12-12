@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lat"]={"lateno":[11042,145123,2391],"latija":[74160]};

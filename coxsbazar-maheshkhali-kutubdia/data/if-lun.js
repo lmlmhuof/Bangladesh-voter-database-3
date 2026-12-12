@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lun"]={"lungoka":[216412,157,814,2],"lungo":[216444,146762,10564],"lunosyo":[373803]};

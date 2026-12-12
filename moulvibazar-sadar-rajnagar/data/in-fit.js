@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fit"]={"fitona":[415620,49068]};

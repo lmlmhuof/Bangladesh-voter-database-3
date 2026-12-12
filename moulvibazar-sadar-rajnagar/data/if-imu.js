@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imu"]={"imucho":[221117,170516]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kit"]={"kitabo":[3136,2875,90096,64158,19768,32113,43505,15],"kitturuniyo":[12841],"kitto":[31320],"kituruniyo":[111733,2011,48804],"kitoniyo":[114269],"kittoniyo":[141571]};

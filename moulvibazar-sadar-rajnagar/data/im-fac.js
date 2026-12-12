@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fac"]={"fachiyo":[49866],"fachiruno":[182377,180180,31,18,54,115,301]};

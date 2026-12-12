@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lam"]={"lamisa":[7282,19583],"lamima":[21066],"lamohulo":[39145],"lamayo":[301543],"lamurongo":[325945],"lamba":[325947],"lamino":[325949,1,7,882],"lama":[366323,132,79,117,61580],"lamicha":[419971,36805],"lameja":[443995]};

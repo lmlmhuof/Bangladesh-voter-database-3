@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aru"]={"aruno":[89869,19560,143474],"aru":[132555,10574,10910,2902,29621,24803,32175,126138,3141],"arucha":[213925],"arujo":[235174],"arunnaharo":[253064],"arujono":[270032],"aruti":[297570],"arujjani":[328297],"arunechcha":[344085]};

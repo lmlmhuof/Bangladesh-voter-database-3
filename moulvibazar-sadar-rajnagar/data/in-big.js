@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:big"]={"bigomo":[48355,204258],"bigono":[405199]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seg"]={"seguno":[419973,12908]};

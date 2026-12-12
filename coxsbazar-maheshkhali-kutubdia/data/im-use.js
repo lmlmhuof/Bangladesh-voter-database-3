@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:use"]={"usechingo":[362707,2]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ate"]={"atero":[50855,9306],"ateboro":[115728,90554]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tic"]={"tichodo":[274094],"tichora":[274618,146256]};

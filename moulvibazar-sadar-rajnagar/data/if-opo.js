@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opo"]={"oporesho":[148455,239194],"opono":[387616],"opoi":[405455,42587,2,2,34]};

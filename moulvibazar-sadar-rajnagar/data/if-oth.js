@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oth"]={"othika":[289527,36],"othoro":[425331]};

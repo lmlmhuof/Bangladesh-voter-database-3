@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:myo"]={"myolokaro":[50191,8010]};

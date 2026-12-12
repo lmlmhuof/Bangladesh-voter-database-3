@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opt"]={"optero":[98292,170361],"optaro":[210974]};

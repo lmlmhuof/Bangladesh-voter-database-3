@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:len"]={"lendu":[87965],"lengora":[371201,50329]};

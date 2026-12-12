@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eng"]={"engo":[356638,6567,0,11000],"engka":[363212],"engochi":[363283],"engkachingo":[373680],"engkacho":[373779],"engkachino":[374803]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utt"]={"uttomo":[5378,108059,72829,141484,10102],"uttoma":[67839,40549,177857],"uttora":[204859,64242,5154,22705,6046,32576,24,152,93639,23737],"uttonggini":[210673],"uttoro":[297093],"uttebuno":[308342],"uttorunonecha":[324388],"uttoruno":[324643,123],"uttorono":[324655],"uttomi":[368311]};

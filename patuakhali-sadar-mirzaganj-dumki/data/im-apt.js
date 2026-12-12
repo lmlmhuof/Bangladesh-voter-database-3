@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apt"]={"aptunnecha":[20445],"apteno":[36980,187586,24780,111629],"aptano":[36990],"aptuno":[37026,275634],"aptero":[38987,47,252299,4702,63],"aptono":[60891,128808,61382,41371,23405,18723,6513,15892,12622],"aptonnecha":[82243,15819],"apterojano":[90915],"aptononecha":[246849]};

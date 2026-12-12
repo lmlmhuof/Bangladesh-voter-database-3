@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:duk"]={"dukuri":[4688],"dukhululo":[53007,16086,315,600],"dukhiramo":[92327]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adh"]={"adhikari":[3954,302077,101571,10545,12241],"adhiro":[34943,72246,57950,25964],"adhuramo":[38002],"adhotero":[263960],"adhomo":[437467]};

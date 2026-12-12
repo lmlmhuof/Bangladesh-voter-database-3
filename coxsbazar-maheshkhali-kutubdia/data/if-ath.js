@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ath"]={"athenyari":[356657],"athubi":[356838],"athongola":[363559],"athoino":[363877],"athoichingo":[373446],"athoinohyi":[373787],"athengo":[374294],"athori":[374883,34]};

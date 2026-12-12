@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sui"]={"suiti":[14156,17836,63943,32675,2085,91705,59553,7701,11191,266,272,1716,401],"suiyo":[93610,3924],"suime":[97539],"suise":[97586],"suikhayo":[156677],"suimachingo":[156704],"suino":[165906],"suichanofru":[172370],"suimeno":[185757,4],"sui":[186613],"suima":[212169]};

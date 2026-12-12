@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:run"]={"runju":[137239],"runojumo":[188137],"runo":[237063],"runu":[292354],"runtomo":[319496,84679],"runoju":[377352]};

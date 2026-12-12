@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bun"]={"bunaji":[21635],"bunarjingo":[48122],"bunarji":[236096,39236,95655,276,438,2,17,97,1,2,7,28,51,25,17,1,5,48,46,64,170],"bunaroji":[335415],"bunuoyo":[371160],"bunarorji":[372271]};

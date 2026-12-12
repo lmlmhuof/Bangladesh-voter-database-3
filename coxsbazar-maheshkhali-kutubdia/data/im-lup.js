@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lup"]={"lupiyo":[51838,2727,56743,2]};

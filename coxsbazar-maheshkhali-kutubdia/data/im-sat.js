@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sat"]={"sathi":[21386,45021,14,301697],"satuno":[87187,144019],"sata":[248422],"satokori":[249998],"satojano":[251528],"satyo":[251946,150]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mef"]={"mefajjelo":[123309,113667]};

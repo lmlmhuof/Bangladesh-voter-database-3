@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yas"]={"yasha":[282333,45861,19299]};

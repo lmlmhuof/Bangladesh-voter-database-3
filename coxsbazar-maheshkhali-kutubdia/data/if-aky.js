@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aky"]={"akyomongo":[373462,43,144,532],"akyo":[374131]};

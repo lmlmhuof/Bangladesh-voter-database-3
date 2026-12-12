@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:puc"]={"puchina":[77766]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngk"]={"ngkohammodo":[85012],"ngkacheno":[363145,11662],"ngka":[364135],"ngkathoino":[373511],"ngkachingo":[373795],"ngkatrokhingo":[374063],"ngkachengoyo":[374133],"ngke":[374304],"ngkaneno":[374827],"ngkocheno":[374957]};

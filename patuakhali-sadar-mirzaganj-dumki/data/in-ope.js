@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ope"]={"openo":[640,462996]};

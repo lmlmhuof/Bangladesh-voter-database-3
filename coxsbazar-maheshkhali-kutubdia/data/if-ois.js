@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ois"]={"oishini":[296805,40,10]};

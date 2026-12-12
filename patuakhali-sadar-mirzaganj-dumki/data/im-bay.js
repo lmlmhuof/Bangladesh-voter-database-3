@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bay"]={"bayo":[110463,290,1762,238,211876,35704]};

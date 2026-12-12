@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aim"]={"aimano":[78730,5606,7009,265417,26591,22972],"aimino":[144390,18366,744,138627],"aimuno":[200219],"aiminuro":[234877],"aimeno":[309754],"aimucho":[375987],"aimono":[388568],"aimo":[464060]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kra"]={"kramoto":[13768,125595,38932,6006,185,523,4645,42,108646],"kramotali":[15573,90]};

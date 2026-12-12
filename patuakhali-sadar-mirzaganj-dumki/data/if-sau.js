@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sau"]={"saugaro":[85650,11432,34927,66690]};

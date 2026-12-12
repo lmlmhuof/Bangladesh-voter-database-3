@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ghi"]={"ghirendro":[211533],"ghiroyo":[370059],"ghilu":[410093]};

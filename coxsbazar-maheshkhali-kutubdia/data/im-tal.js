@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tal"]={"talemunnicha":[31158],"talemunnecha":[31200,69,1079],"talukodaro":[75032,4517,131869,122,1401,147717,119,104,1393,1511,317,3056,191,1801,4146,1514,4388,459,1370,681],"talukadaro":[363463],"talokokudaro":[374212],"talebo":[386627]};

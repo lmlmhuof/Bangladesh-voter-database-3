@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:huk"]={"hukumo":[136600,119036,14850,14931,4912]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dao"]={"daolato":[238837,133589]};

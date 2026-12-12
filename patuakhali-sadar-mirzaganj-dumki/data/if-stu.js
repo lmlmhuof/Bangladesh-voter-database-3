@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:stu"]={"stunto":[23362,852,475293],"stuudino":[302718,7,253]};

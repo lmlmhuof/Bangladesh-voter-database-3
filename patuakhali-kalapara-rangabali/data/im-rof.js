@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rof"]={"rofikunnaharo":[4222],"rofeja":[9565,227,101870],"rofikunchecha":[25037],"rofikulo":[26177,58125,223774],"rofikuno":[54662,43459],"rofochano":[97322],"rofiko":[98875],"rofejano":[118082,75721,88991],"rofatema":[198287],"rofojano":[204476,19674,6,1612,17,137,1880,38815,19,925],"rofojani":[227338,9426]};

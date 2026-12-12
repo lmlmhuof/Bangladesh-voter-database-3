@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yum"]={"yumomano":[199766],"yumona":[283604]};

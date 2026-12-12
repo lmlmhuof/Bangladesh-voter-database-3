@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:enn"]={"ennano":[466880,50,149,24]};

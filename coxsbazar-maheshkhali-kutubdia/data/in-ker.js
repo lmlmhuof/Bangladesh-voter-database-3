@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ker"]={"keramoto":[236291,275,24972,56509,20651],"kerimongo":[373499],"keri":[373717]};

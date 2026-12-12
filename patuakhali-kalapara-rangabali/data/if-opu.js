@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opu"]={"opurbo":[7528,1384],"opu":[131258]};

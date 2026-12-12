@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ers"]={"ershoko":[249812],"ersheko":[269994,155],"ershbedo":[280060]};

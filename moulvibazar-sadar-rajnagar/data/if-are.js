@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:are"]={"arecho":[16842,3873,255517],"arefino":[37362],"arefato":[115885],"arengo":[274370,2,584,208,2,15,298,47]};

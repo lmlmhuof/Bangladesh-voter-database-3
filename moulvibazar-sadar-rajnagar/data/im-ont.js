@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ont"]={"ontoli":[48369],"onto":[251331,13],"ontorani":[251378],"ontori":[254405],"ontorono":[275529,5],"onti":[291172],"ontoi":[317396],"ontika":[366875,148,381,60449,8,2569]};

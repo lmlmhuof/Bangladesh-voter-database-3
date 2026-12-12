@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:irs"]={"irshado":[7266,42836],"irshbado":[118195]};

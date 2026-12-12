@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lib"]={"liborosa":[38700],"libono":[195783]};

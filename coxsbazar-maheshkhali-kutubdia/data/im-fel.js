@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fel"]={"felu":[21754],"felodouso":[37527],"fela":[53985],"feli":[65596],"felonijano":[113262],"felani":[141649,84],"fella":[148400],"felono":[186628,42125,37696],"feliyo":[201470],"felano":[228783,244,27],"feloni":[242947,8642],"felo":[252001,2365]};

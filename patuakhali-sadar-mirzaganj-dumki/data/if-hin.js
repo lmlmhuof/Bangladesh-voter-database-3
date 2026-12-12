@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hin"]={"hinuro":[52827,310],"hingoguladdino":[54217],"hinde":[282411],"hinggulo":[292664,87633,13859,26709,17432,619,7893,11150],"hinggu":[373274],"hingogulo":[387919,14660,47043,16844,24972],"hinggolo":[396392],"hindulo":[428734],"hinggilo":[478075]};

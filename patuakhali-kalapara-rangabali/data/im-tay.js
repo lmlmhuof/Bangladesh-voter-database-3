@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tay"]={"tayo":[68279,3992,252,58688,73099,3706,37649]};

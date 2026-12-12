@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bbo"]={"bbomora":[58321,15555,21063,6630,792,19,60333,232142],"bbomori":[71745],"bbomorendro":[98748,190887],"bbomoro":[118300]};

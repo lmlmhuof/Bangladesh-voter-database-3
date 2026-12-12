@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:las"]={"lashemo":[58039,20,25],"lasu":[72203,28579,2142,43100,54326,367,32,319,55783],"lasuko":[76138],"lashu":[95215,24,6],"lasumo":[113763],"lasemo":[134990],"lasiongo":[356659]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ren"]={"renojoali":[19487],"renju":[36576],"renu":[94957,95414,33061,17610,42757,1214,9397,5798,217]};

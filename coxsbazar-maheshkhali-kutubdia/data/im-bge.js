@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bge"]={"bgemo":[267703,28915,19743]};

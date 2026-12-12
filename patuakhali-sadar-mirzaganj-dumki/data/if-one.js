@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:one"]={"oneda":[34562,110],"onejo":[48034],"onecho":[287866,159367],"onesho":[358309]};

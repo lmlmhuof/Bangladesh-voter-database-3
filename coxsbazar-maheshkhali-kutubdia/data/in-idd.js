@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:idd"]={"iddricho":[41921]};

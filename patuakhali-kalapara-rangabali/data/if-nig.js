@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nig"]={"nigabano":[6025,166905],"nigamano":[178751,8,41258],"nigamo":[196547]};

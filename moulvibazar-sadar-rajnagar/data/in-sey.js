@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sey"]={"seyo":[93280,132695,183987],"seyodo":[148023],"seyukta":[216425]};

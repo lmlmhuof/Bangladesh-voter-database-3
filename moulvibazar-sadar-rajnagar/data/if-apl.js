@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apl"]={"aplano":[93755,40,165,125]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:poi"]={"poirajo":[99545,79185,10914,69992],"poino":[240598],"poilendro":[255232,48144,67],"poidonyo":[336608],"poityo":[468762]};

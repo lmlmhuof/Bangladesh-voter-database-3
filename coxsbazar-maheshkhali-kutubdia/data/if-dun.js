@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dun"]={"dunuro":[36879],"duna":[114488],"dunali":[184674],"duno":[187361],"dungoshasono":[252917],"dungose":[373548,579]};

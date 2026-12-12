@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buc"]={"buchono":[47163],"bucheyo":[365042],"bucha":[421582,1575],"buchulalo":[429177,51,206,1227,268]};

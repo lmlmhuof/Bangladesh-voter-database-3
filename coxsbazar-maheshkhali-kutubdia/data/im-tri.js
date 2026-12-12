@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tri"]={"trincha":[23087,359690],"tripura":[98409,109976],"trina":[249476],"tripurashbori":[251786]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:upi"]={"upindro":[124094,13908]};

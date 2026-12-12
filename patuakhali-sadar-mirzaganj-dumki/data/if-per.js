@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:per"]={"peramani":[122734],"peri":[203438],"perllato":[345661]};

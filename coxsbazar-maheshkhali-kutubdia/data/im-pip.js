@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pip"]={"pipa":[247888,1100],"piposhbori":[260927,87]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kio"]={"kioniyo":[103193,38991]};

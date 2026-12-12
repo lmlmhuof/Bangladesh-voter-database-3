@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ret"]={"retulo":[163493],"rethono":[363244]};

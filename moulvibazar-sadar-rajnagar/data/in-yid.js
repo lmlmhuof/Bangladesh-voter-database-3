@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yid"]={"yida":[94607,74445,66036,43972,2,2],"yido":[94709,178407,30,302,73],"yidatunnecha":[251524]};

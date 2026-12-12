@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lon"]={"lonchono":[24253],"loni":[24628],"lonchikrishnto":[107213,18],"lonchi":[152039],"lonchoro":[154881]};

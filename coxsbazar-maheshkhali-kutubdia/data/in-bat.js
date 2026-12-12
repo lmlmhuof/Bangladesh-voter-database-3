@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bat"]={"bateno":[12682,308768],"batasi":[81543,299053,1233],"batuno":[96898,187399,1798,7508,13392],"battu":[109995,18250],"batu":[153604],"bati":[251686],"batunnecha":[293004],"bathoi":[373488],"bathui":[373733],"batunnicha":[386200]};

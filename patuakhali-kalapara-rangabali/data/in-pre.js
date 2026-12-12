@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pre"]={"premangoshu":[6846],"prema":[54019],"preme":[93754],"premika":[263842]};

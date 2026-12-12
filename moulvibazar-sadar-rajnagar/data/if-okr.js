@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:okr"]={"okruro":[255208,315],"okruromoni":[255417]};

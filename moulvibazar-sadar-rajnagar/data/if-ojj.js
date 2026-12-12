@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ojj"]={"ojjuruno":[2650,168093,226681,1,2,38,7,2,639,180,4597]};

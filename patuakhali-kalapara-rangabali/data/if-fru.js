@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fru"]={"fru":[30713,14,45,53123,72090,1090,2,28276,1260,11],"frucha":[156696],"fruchayo":[156718],"fruongo":[157084],"fruchanoyo":[160298],"frubano":[172083]};

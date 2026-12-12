@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:geo"]={"geoyo":[124446]};

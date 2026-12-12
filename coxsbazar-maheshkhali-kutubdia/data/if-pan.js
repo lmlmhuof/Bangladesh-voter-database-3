@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pan"]={"pangoshu":[98973,2],"pancho":[360821,17854,194,1836],"panotosho":[381156]};

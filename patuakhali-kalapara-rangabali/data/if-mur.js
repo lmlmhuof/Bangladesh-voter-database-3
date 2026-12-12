@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mur"]={"murado":[2806,2169,95200,89799,4410,25148,11596,10149,53,55271,244,89],"murari":[6559],"murshidulo":[13506],"murtoja":[27632,26581],"muroshido":[81503],"muro":[132959,14520,160132],"murodarajo":[137578],"murulo":[188480],"murosuro":[268983],"muroshiyo":[271922],"muradulo":[311515]};

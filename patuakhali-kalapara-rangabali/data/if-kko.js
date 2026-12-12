@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kko"]={"kkobado":[92956]};

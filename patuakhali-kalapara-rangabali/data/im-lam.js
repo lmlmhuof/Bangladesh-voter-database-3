@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lam"]={"lamanio":[8579,75154],"lamoeu":[31307],"lameu":[31327],"lameno":[31761],"lamau":[83698,88356],"lamano":[92196],"lamechingo":[92512],"lamaicho":[156179],"lama":[156665,43],"lamachi":[165935],"lamo":[172120,13311],"lamakheno":[185371,254],"lamosono":[288233],"lame":[297593]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ore"]={"orejo":[39635,157142],"orecho":[74416,74844,156145]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bom"]={"bomora":[63515,117515]};

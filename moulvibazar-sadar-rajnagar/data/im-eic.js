@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eic"]={"eicho":[127452,14487],"eichorapla":[366596]};

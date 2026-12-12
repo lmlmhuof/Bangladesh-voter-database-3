@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lun"]={"luna":[105465,137367,60661,70748],"lungoka":[216446]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mae"]={"maechingo":[40876,60042],"maefu":[185732]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:doc"]={"dochano":[101496,7,76739],"dochoturo":[223409]};

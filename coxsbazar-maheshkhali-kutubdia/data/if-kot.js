@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kot"]={"koto":[26607,214427,137194],"kotubi":[27306,26136,3399,999,7963],"kotubo":[225074],"kotobiro":[365635]};

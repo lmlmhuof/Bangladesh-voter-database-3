@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipo"]={"ipotu":[131565],"iporajo":[198016,24852,443]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fit"]={"fitaro":[131221,38370,46286,44,16,46,2,50,52973],"fitoduniyo":[234763]};

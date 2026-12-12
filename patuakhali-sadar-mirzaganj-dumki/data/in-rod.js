@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rod"]={"rodba":[22472,216686],"rodduro":[112554],"rodela":[112816,51890],"rodosi":[118336],"rodaro":[285903],"rodbono":[308989]};

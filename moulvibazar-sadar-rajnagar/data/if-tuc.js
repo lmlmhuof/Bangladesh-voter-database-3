@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tuc"]={"tucho":[6317,173714,19,36,1218,230330],"tucha":[321199]};

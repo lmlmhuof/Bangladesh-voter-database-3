@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nab"]={"nabo":[37843,121848,110044],"nabaloko":[109620],"nabaroyo":[273431],"nabarono":[299989],"nabacho":[342230,51191,252],"nabaso":[368383,202],"nabbaso":[369896],"nabiro":[393393,18],"nabhasho":[418002]};

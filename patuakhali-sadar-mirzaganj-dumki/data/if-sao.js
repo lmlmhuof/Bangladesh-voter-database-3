@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sao"]={"saodagaro":[129774],"saojalo":[227093,212,159,415,5359],"saokoto":[409196,45583],"saokato":[415425,39418,3221]};

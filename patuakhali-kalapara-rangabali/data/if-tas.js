@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tas"]={"tasudo":[2101,84250],"taseno":[47894],"tasiro":[91277]};

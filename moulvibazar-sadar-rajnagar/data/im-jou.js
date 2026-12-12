@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jou"]={"joura":[8771,163449,8,27772,243247],"jouruno":[181274],"joukuno":[413332,19]};

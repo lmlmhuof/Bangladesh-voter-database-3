@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sne"]={"snehomoyo":[19113,422743],"snehangoshu":[22898,50]};

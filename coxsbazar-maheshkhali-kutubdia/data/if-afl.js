@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afl"]={"aflatuno":[167364,97,131452]};

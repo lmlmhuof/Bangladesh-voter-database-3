@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uth"]={"uthoyo":[8596],"uthuno":[8827],"uthano":[31869,70044,70191,0],"uthino":[65477],"uthachingo":[156640,27],"uthanto":[156943,2]};

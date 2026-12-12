@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aul"]={"aula":[792,11560,38624,199],"auliyo":[1697,36191]};

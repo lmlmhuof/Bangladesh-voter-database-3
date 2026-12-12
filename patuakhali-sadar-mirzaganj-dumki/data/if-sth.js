@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sth"]={"stholo":[656,1,10,9,10,3,395,21,239,64,324,138,45900,40769,302476,224,48144,51157],"sthaloprohori":[1209],"stholoprohori":[391114],"sthapohori":[430386]};

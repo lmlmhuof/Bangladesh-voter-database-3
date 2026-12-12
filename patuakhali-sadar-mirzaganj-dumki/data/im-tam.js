@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tam"]={"tamanna":[67922,27946,2691,21485,137681,193098],"tamesa":[106964],"tamima":[110316,296816],"tambila":[199146],"tambelo":[221023,36],"tambhono":[244350],"tamolima":[262097],"tamema":[342905],"tamu":[343241],"tamono":[348425],"tamobitano":[394391],"tamobila":[426429],"tamejano":[432356],"tamasa":[435030]};

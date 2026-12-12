@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:una"]={"una":[187138,114066],"unaiso":[260039],"unaicho":[381888]};

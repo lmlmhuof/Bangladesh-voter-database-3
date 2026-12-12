@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tau"]={"taucho":[39374,145927,34205,33690,7685]};

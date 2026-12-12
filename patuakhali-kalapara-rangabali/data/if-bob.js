@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bob"]={"bobhishono":[6531],"bobojuko":[82109],"bobu":[240327],"bobokoro":[267600],"bobolu":[303401]};

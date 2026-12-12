@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lae"]={"laechingo":[8588,320]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sil"]={"silobhana":[18755],"sila":[37680,43287,155274,110275],"siliyo":[108125],"silobhiyo":[109609],"silika":[185992],"silopi":[247655],"silobhera":[301025],"silufa":[431599],"silobhi":[457485],"silo":[463258],"silpi":[497444]};

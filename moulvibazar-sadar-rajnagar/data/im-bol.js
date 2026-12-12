@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bol"]={"boli":[9250,122560],"bolenuro":[69197],"boloi":[141913,94,517],"bolu":[186328,2],"bola":[209703],"bollobi":[274080],"boloboti":[336404],"bolai":[340663]};

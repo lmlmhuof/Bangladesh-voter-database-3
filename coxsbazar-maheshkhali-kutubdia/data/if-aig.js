@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aig"]={"aigyapuro":[162280],"aiga":[162704]};

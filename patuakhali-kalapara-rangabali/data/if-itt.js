@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itt"]={"ittefako":[225410,3932,542],"ittofako":[237272],"ittefa":[287454]};

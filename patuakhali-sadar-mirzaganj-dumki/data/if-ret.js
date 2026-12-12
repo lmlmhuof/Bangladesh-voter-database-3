@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ret"]={"retnoshboro":[97168],"retali":[203389,1032,2,2,2,7921,34,534,3721,18493,149018],"reto":[204212]};

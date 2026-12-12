@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aip"]={"aipi":[236679,166970]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sas"]={"sasuro":[42712],"sasi":[98113],"sashsi":[151148],"sasona":[464710,279]};

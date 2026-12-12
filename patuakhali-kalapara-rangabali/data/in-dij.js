@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dij"]={"dijeno":[170080],"dijiyo":[270979]};

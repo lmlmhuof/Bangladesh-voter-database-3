@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pun"]={"punu":[111905],"punju":[255882],"punno":[266233]};

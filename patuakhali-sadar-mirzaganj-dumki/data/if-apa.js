@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:apa"]={"apango":[37679,231179,997,183322,348,495,28585],"apajo":[158212,42693,34528],"apajoddino":[251824],"apalatuno":[478614],"apataro":[482195]};

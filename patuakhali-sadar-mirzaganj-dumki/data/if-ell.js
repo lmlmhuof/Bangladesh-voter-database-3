@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ell"]={"ellemo":[480894]};

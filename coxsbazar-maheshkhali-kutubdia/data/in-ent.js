@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ent"]={"entejaro":[24396,7698],"enteja":[33104],"entekabo":[105339],"enterajo":[260838,11840,788,12105,15342,182,5864,115,3512,22986,31711,4998],"entekabulo":[333736],"entejarulo":[366085]};

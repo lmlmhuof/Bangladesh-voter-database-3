@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sth"]={"stholo":[657,10,9,10,3,395,256,4,64,462,389057,312,48144],"sthaloprohori":[1209],"stholoprohori":[391114]};

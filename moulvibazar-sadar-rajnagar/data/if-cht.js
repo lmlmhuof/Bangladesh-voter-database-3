@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:cht"]={"chttaro":[130197,211811,119426],"chtraro":[264657]};

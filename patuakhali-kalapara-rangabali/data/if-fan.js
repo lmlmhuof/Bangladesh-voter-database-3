@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fan"]={"fanirulo":[62432],"fanu":[246089,1097]};

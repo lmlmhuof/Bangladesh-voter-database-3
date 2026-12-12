@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yod"]={"yodhistiro":[7355],"yoddaro":[109448],"yodunatho":[113582,27945],"yodu":[131059,88504],"yoddino":[197109,60813,22169]};

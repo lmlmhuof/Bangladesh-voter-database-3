@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:khu"]={"khuroshido":[23861,73969,2039,48602,82865,167129,51289],"khuroshedo":[50161,82970],"khunaro":[66646,222726],"khudiramo":[105875,59600],"khunnaro":[277658],"khunonaro":[326835],"khuni":[487666]};

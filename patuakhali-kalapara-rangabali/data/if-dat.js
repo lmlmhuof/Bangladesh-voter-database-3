@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dat"]={"datuyo":[107967],"dato":[169457],"dattaro":[280190]};

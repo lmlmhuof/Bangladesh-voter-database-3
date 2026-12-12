@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:neg"]={"negaro":[71],"negomo":[272893],"negojano":[292074]};

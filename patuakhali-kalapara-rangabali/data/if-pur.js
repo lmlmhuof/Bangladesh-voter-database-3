@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pur"]={"purno":[31936,71206,58718,94669],"purnochondro":[103116,28]};

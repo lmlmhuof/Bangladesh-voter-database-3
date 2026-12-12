@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jag"]={"jagirodaro":[135084],"jagiruno":[199822,1176,5391,372,78980],"jagirunonnecha":[200596],"jagirunnecha":[200603],"jagama":[336154,2,5469,161,62,144,24394,218,54018,2,246,308],"jagoyo":[341767],"jagodeiyo":[342979],"jagiyo":[367341,55195,5880],"jagodaiyo":[420629],"jagyama":[421632],"jagode":[430198],"jagodehiyo":[430202]};

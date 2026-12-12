@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nos"]={"nosorato":[3020],"nosiba":[8890],"nosoneyo":[14171],"nosonabhanu":[78797],"noshena":[81162],"nosina":[95063],"nose":[172067],"nosima":[197752,78979],"nosimono":[252052],"nosurobanu":[288069]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hob"]={"hobaicho":[13268],"hobayo":[13300,9,5],"hobaiyo":[40763],"hobbanu":[107775,9173,5796],"hobbano":[115913,60,108637],"hobobanu":[117397],"hobo":[131334,85939],"hobila":[157438],"hobiba":[304837],"hobija":[373433]};

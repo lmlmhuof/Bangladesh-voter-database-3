@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ish"]={"isha":[23249,59186,57737,52372],"ishiyo":[26149],"ishita":[106597,50368,137667],"ishoka":[348325],"ishbori":[428169]};

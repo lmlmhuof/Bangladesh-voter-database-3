@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dat"]={"datulo":[17020],"dato":[135077,96368,32],"datunnecha":[179395,55952,1019,24082],"datuno":[246332,25337]};

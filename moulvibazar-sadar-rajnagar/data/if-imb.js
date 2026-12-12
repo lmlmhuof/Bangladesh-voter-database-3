@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imb"]={"imboro":[172799,94,36,176,60814,30,2,284,1934,39914],"imbojoro":[301465]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bac"]={"bachu":[360236],"bachiyo":[413353],"bachiruno":[420856],"bachirulo":[491169]};

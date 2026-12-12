@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pay"]={"payo":[8375,263,47997,51447,47418]};

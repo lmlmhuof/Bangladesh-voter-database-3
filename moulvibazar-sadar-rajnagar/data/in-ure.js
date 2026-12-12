@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ure"]={"urecha":[441024,26772],"urecho":[467827,241],"uresho":[472271]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uth"]={"uthachi":[217978,1],"uthaongo":[373583],"uthenochingo":[373660,329,904],"utheno":[373705,140,73,156,751],"uthengo":[373843,344],"uthenocha":[374118,134,85,27]};

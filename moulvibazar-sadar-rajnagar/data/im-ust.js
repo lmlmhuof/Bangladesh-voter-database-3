@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ust"]={"ustarulo":[12044],"ustaruno":[12046,322058,70853],"usto":[83520,194812],"ustaro":[97796,2,5,47625,71360],"ustai":[108265,110549],"usthari":[145426],"ustarunonecha":[396430],"ustari":[472569,105,37]};

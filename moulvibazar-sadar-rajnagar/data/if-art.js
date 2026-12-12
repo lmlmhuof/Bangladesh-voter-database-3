@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:art"]={"artharo":[12403,19],"artosodagoro":[283029]};

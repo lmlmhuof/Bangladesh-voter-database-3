@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fas"]={"fashimo":[360440],"fase":[363221,11,11606]};

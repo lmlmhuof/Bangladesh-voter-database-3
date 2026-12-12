@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:chy"]={"chyarago":[15292,196495,212867],"chyatarji":[51892,35780,1567,1283,8765,33,2,2,2,5794,49,85,255,105,284,59215,23542,4808],"chyartaji":[82330],"chyataji":[100793],"chyara":[113529],"chyaragali":[145030,122841],"chyodhuri":[246436]};
