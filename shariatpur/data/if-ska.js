@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ska"]={"skandar":[40462,165577,428403,215431],"skan":[503622,233003]};

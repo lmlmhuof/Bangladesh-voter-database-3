@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lam"]={"lamin":[502458],"lam":[554430,99716,61805,14681,221569],"lamiya":[824030],"lama":[883968]};

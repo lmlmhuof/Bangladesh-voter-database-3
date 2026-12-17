@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lek"]={"leka":[202452],"lekotun":[1077058]};

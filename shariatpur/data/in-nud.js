@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nud"]={"nudorat":[209575,91671],"nudar":[338845,592041]};

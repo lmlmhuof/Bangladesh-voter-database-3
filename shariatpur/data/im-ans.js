@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ans"]={"ansoman":[4567],"ansu":[245286,832213],"ansumon":[265200],"ansoli":[770611],"ansuman":[1116812,21079]};

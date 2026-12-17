@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:omb"]={"ombela":[353760,671332,2057],"ombiya":[443247,497868],"ombol":[1055886]};

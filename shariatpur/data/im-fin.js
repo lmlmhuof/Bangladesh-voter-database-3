@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fin"]={"finosu":[448046],"finosi":[508458,202],"fintu":[774348]};

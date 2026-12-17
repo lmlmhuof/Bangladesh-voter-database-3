@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ses"]={"sesind":[226802],"ses":[294900,63639,94681,21162,120934,86866],"sesendar":[630223],"sesomot":[641115],"sesu":[948819],"sesodhor":[1017182],"seser":[1024178]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:net"]={"netoyaj":[315551],"netor":[317056],"neta":[490834],"netu":[978389]};

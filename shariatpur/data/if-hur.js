@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hur"]={"hurayora":[495058],"huroju":[608588],"huromuj":[675916],"hurul":[883726]};

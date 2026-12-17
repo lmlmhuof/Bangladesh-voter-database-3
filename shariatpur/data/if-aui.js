@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aui"]={"auikar":[984645,62,16616,1663]};

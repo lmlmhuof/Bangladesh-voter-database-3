@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:til"]={"tilok":[18294,56975,322092,340182,285,6,232,320110],"tilokojan":[18316,67],"tilekojan":[18381],"tilisiya":[229891,16,2],"tili":[233965],"tilokotoma":[672776],"tilihi":[807939],"tilot":[978154],"tilu":[1146109]};

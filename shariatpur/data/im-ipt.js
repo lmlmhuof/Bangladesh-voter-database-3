@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ipt"]={"ipteara":[192376]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lif"]={"lifodar":[916657]};

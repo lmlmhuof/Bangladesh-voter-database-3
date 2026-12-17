@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sef"]={"sefalodar":[18842],"sefan":[25859],"sefat":[40825,723713,172,336654,182],"sefer":[85506],"sefatulah":[95702,668993],"sefot":[271500,125759,1282],"sefantor":[319047],"sefon":[328342],"sefaul":[491481],"sef":[555856],"sefayet":[640237,4,7521,12461],"sefayatulah":[646553],"sefali":[715321],"sefayetulah":[1096876]};

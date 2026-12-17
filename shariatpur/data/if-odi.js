@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:odi"]={"odir":[213430,756390],"odit":[1017163]};

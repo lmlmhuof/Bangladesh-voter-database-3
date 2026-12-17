@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:moi"]={"moiful":[40961,414796,2885,314179,11454],"moidon":[661455],"moifun":[752243],"moirom":[783325,872,1308,21,878],"moifol":[785441,140,360114],"moifolojan":[1117336]};

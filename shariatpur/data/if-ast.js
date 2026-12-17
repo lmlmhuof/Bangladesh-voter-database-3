@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ast"]={"astor":[282387,49482],"astakor":[1055757]};

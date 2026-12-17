@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:onj"]={"onjoda":[109104,54779],"onjot":[210600,763567],"onjon":[296128,2096],"onjokul":[423164,290],"onju":[639172],"onjath":[737641],"onjun":[1008007,3825,6477]};

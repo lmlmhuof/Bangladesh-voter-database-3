@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bng"]={"bngsi":[116340,656601,860],"bngku":[252273],"bngkim":[969494,7559,56911]};

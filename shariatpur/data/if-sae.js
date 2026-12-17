@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sae"]={"saedal":[55275],"saer":[675095],"saemod":[834359],"saekodar":[1062521]};

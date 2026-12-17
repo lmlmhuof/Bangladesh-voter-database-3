@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:koy"]={"koyaj":[65176,431255,86188,88059,77396],"koyolasi":[123941],"koyosal":[129283],"koyel":[197024,268638],"koyoron":[326242],"koyal":[532770,2,108,110,203,8],"koyorul":[680694],"koyam":[692552],"koyosor":[918715],"koyor":[991256],"koyorun":[992491]};

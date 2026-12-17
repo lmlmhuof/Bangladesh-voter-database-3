@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gak"]={"gak":[642869,182830]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mud"]={"mudur":[194170],"mudi":[225830,598],"muda":[229579,127983,675226,47690],"mudhoron":[324537],"mudhu":[383776,21807,635189],"mudhumala":[402698,111323]};

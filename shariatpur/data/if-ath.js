@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ath"]={"athadar":[1110230,21]};

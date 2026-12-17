@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alf"]={"alfaruk":[733098],"alfam":[739833],"alfoyosal":[1149613]};

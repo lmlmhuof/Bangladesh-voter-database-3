@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tog"]={"togobor":[33023],"togodar":[61307],"togor":[201145,218524,64,154,86,21565,99],"togan":[293973],"togodir":[803800]};

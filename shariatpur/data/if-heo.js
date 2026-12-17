@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:heo"]={"heoladar":[742285,203964,148429]};

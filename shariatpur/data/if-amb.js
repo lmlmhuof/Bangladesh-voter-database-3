@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:amb"]={"amborali":[53159],"ambiya":[87735,734027],"ambika":[118187],"ambor":[317291,706058]};

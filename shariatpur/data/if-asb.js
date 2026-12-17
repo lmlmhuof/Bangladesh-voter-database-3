@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:asb"]={"asbed":[45830,129,543708,11345],"asboni":[47399],"asberd":[62069],"asbad":[74751,258067,1060,508232,147275],"asbina":[136386],"asbab":[216631,437347],"asbada":[309228],"asbob":[350338],"asbedali":[559648],"asbobali":[601052],"asbini":[827573]};

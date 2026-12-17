@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gel"]={"gelenur":[55446,384618],"gelek":[471787,21883,318797],"gelapoja":[473966],"gele":[823902],"gel":[932219],"geli":[955175],"gelobahar":[1017422],"gelamun":[1043103],"gelimon":[1043205]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:diu"]={"diu":[200594,129898],"diuk":[224181,74667]};
