@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gas"]={"gasi":[6949,104064,69270],"gasbiram":[254493,419406,168573]};

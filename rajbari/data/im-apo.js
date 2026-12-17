@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apo"]={"aporinesa":[878],"apojan":[102171,136005],"apoja":[135819],"apofuruja":[452074],"apon":[470619],"apoyesa":[648186],"apoti":[693158],"aposun":[856687,12,78155],"aporoja":[913285],"aposa":[925356],"aposana":[973393]};

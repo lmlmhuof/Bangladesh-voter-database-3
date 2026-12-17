@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:spe"]={"spelin":[922412,43,114]};

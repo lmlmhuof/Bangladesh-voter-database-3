@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:smo"]={"smoron":[313651,737],"smorojit":[526118,466,710]};

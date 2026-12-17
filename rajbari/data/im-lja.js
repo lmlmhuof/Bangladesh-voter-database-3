@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lja"]={"ljato":[434276,74607]};

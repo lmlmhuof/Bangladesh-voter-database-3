@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ket"]={"ketor":[247471],"ketoya":[318918],"ketaron":[331559],"ketori":[358574,47373,33759,414514],"ketekojan":[377196],"ketejan":[453744,380096],"ketu":[506476,81386,4886,422,63519,195262,42374,8],"keta":[525378],"ketiri":[555236],"keti":[607910],"keturi":[685479],"kethosolja":[693193],"ketojan":[911017],"ketun":[937488]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mr"]={"mr":[94325,611403,46870]};

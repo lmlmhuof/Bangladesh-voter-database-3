@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:per"]={"pera":[53603,94513]};

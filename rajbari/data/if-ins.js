@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ins"]={"insu":[260487,9179,493529]};

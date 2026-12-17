@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lun"]={"lungfor":[487184,478713],"lungskesbor":[785813],"luna":[820285]};

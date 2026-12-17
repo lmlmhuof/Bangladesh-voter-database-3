@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jid"]={"jida":[241500,393912]};

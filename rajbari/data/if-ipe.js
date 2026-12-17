@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipe"]={"ipedr":[343676],"ipen":[624693],"ipendronak":[775991]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bif"]={"bifa":[424010,495086]};

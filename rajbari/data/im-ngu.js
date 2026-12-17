@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngu"]={"ngubegom":[659937]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imb"]={"imbor":[62538,155693,62897,356744],"imbar":[409269],"imbot":[811269],"imbat":[937684]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:utd"]={"utdis":[618044,2]};

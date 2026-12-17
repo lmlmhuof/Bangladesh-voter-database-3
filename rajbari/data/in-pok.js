@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pok"]={"pokir":[45176,382919],"pokoraj":[275506],"poksi":[289181],"pokolu":[423688],"pokiron":[666943]};

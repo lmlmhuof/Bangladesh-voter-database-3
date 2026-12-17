@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dig"]={"digindr":[56000],"digendr":[57958,245013,117497,3801,3306,211853,11901],"diginti":[105349],"digendronath":[183584,90925,478664,6,2],"digendi":[414032],"digendonath":[424271],"digom":[481366],"digin":[674224],"digen":[745666],"digindir":[753863],"digombor":[784870]};

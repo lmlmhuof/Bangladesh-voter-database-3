@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:opa"]={"opaton":[103801,34],"opana":[135135,4],"opatan":[436749]};

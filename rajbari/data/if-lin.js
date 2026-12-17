@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lin"]={"lingkon":[148079],"linosad":[420575],"lingku":[759410]};

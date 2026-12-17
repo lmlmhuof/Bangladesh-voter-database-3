@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usa"]={"usakant":[61367,22,537221],"usa":[746581]};

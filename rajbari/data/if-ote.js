@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ote"]={"otem":[930432]};

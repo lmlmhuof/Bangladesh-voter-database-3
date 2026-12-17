@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mub"]={"mubina":[220251,478],"mubasosara":[818557],"mubada":[890507],"mub":[976447]};

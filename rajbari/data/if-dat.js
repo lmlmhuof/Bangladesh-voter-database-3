@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dat"]={"dat":[29908,233882],"datoromamut":[344475],"data":[479036,213382,232458],"datakorn":[692307,90314],"datar":[768128]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oyu"]={"oyufa":[207019,44,756466],"oyuda":[486141],"oyuba":[681841]};

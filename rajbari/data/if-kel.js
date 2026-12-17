@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kel"]={"keladi":[106620],"kela":[202194],"kelaft":[312117,1117],"kelek":[329749],"kelu":[363967,36431,427741,1645],"kelafot":[545315,342992],"kele":[686241],"kelal":[782262]};

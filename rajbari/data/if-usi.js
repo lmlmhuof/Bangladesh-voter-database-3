@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usi"]={"usim":[7111],"usina":[158430],"usilal":[829164,4,6,2,16]};

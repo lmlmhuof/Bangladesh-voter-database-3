@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:num"]={"numa":[93452,310524],"numudin":[226466],"numut":[546034],"numan":[633710]};

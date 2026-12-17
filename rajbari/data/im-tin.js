@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tin"]={"tinu":[214397,213239],"tintu":[282548],"tini":[529477],"tinatini":[645122],"tina":[790071,48156],"tinojira":[821210],"tinonesa":[894157]};

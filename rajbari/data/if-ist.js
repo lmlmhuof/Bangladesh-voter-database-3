@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ist"]={"istaj":[103525,200,405997],"istak":[670794]};

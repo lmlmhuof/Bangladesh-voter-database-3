@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:piu"]={"piu":[514040,50490]};

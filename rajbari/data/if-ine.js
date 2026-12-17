@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ine"]={"inem":[75287,96,234779,79],"ined":[623254],"inemunis":[669646]};

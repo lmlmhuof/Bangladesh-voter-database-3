@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rat"]={"rath":[37821,49621,11368,8404,859351],"ratum":[88626],"ratul":[98855,328843,39],"ratsam":[721268]};

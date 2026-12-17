@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bum"]={"bumika":[63261,212784,28034],"bumi":[285707,691313]};

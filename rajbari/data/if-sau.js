@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sau"]={"saudi":[63992],"saud":[117740,49854,174,744,1826],"saumodin":[223007],"sau":[273241,12090,493829],"saudali":[548399],"sausad":[786324]};
