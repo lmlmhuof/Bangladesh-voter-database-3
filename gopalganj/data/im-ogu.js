@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ogu"]={"ogupt":[753409,8818,2]};

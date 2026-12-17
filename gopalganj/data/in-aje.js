@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aje"]={"ajeda":[475961,594724]};

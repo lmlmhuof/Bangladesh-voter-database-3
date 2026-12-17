@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lum"]={"luman":[64115,48144,163685,110678],"lumun":[166319],"luma":[297814],"lumana":[478204]};

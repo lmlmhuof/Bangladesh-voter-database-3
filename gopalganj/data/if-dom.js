@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dom"]={"domirudin":[93497],"domodor":[187159],"dom":[276940,32,6,45,2,56,1992,36,14663,141,6,1370],"domasu":[535808],"domoroth":[767037],"domonik":[943077]};

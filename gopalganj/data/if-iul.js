@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iul"]={"iulas":[112830,111],"iulub":[349861],"iul":[416401]};

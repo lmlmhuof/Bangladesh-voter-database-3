@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gen"]={"gendu":[349820,57476],"genendr":[829060]};

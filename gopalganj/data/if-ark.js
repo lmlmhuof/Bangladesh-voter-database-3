@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ark"]={"arkoson":[328,188413,35526,400,248472,72757,28248]};

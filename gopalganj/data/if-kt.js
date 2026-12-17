@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kt"]={"kt":[83655,402735,199727,152447,514]};

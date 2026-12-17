@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ger"]={"gerant":[1024074]};

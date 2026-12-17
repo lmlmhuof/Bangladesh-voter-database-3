@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ltf"]={"ltfor":[51403,113223,135101,29496,710064,8936],"ltfun":[141542]};

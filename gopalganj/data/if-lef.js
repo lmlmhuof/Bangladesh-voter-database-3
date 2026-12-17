@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lef"]={"lefor":[432,57,47,466160]};

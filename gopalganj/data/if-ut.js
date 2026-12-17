@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ut"]={"ut":[42560]};

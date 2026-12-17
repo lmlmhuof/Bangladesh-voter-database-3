@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fis"]={"fisarodin":[328100]};

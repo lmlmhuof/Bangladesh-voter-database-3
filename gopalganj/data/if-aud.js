@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aud"]={"aud":[69931],"audin":[128978,3591],"auda":[775608],"audali":[1048075]};

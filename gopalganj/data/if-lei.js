@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lei"]={"leis":[34674,188918]};

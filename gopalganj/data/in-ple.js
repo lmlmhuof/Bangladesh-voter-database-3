@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ple"]={"pleto":[369845,597441],"pletu":[955517]};

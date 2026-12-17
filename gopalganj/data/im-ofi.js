@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ofi"]={"ofijan":[212537],"ofiya":[374663],"ofiron":[434742],"ofironesa":[500528,116],"ofija":[578718,274065,1282,157769]};

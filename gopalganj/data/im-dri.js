@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dri"]={"drikini":[170098],"drilali":[202873,823543],"drilu":[209178,185525],"drirga":[271430,566883],"dripti":[670037],"dripoti":[1025349]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mou"]={"mounus":[11968,551982],"mouj":[88038,52397,167],"moulas":[112322],"mousub":[119138],"mousup":[230973],"mour":[626331],"moujali":[749027],"mourudin":[798907],"moudin":[856911]};

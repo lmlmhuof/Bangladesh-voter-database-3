@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iru"]={"iruj":[15705],"iruya":[23116],"iru":[57921,388011,119730,404968],"irujan":[74634],"irun":[180955],"irujal":[297131],"iruk":[512809],"irup":[556200]};

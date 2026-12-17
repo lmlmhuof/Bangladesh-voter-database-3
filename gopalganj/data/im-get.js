@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:get"]={"getorodasi":[65070],"geta":[109126],"gethori":[246597]};

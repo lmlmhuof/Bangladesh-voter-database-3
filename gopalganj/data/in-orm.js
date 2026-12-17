@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:orm"]={"ormoni":[264548],"ormetoban":[610832]};

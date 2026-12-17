@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fim"]={"fima":[275812,555282,197929]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ste"]={"stela":[684728,71673,267595]};

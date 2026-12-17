@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:adj"]={"adjohit":[233786],"adjesbor":[663098]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emb"]={"embodorul":[284485,879],"emborokot":[351833]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ata"]={"atabun":[23264,898,194387,48970],"atahar":[92208,26621,473519],"atarun":[166360],"atabunahar":[267640],"atar":[330543],"atafunonesa":[333295],"atayara":[404876],"atabunesa":[517119],"atabunonesa":[521506],"ata":[927638,121429,8475],"ataron":[989571],"ataur":[1082388]};

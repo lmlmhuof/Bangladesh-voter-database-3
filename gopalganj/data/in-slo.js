@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:slo"]={"slota":[678912]};

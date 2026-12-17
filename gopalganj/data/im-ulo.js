@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ulo"]={"ulofatun":[2655,430565,283282],"uloka":[21008,217772],"ulopi":[32120,157037,7752,146,341428,4001,11487,36],"ulofa":[379938,543821],"ulofutun":[641109],"ulomala":[827265],"ulofutunesa":[972453]};

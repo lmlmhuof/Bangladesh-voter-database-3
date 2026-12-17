@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aus"]={"ausuf":[53238,509564,17888],"ausup":[388243]};

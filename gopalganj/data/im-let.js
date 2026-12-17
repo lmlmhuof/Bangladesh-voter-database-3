@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:let"]={"letaj":[727697,60]};

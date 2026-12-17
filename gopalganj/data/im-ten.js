@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ten"]={"teni":[261209,11997,274895],"ten":[482085]};

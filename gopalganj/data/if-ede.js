@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ede"]={"edel":[630118,419658]};

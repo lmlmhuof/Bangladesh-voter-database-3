@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mep"]={"mepala":[258389,329720],"mepotar":[527963,1092]};

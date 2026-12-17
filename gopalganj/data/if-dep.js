@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dep"]={"depari":[302334],"depal":[662821,107642,178,205060,93949]};

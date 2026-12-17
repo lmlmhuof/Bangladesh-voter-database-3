@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:feg"]={"fegu":[595722,2]};

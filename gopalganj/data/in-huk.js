@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:huk"]={"hukum":[82693,70536,20566,68899,386782,74632,86]};

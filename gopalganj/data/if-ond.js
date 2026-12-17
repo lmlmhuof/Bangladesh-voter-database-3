@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ond"]={"ondriy":[949143,19],"ondiy":[968140]};

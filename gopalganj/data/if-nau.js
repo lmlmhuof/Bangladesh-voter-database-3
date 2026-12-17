@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nau"]={"nauhi":[72951],"naun":[157407,75,107],"nau":[932845]};

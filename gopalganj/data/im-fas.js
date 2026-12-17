@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fas"]={"fasida":[180063,220,68],"fasima":[271834,509,138,25]};

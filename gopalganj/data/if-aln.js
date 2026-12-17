@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aln"]={"alngir":[240023,283855,168782]};

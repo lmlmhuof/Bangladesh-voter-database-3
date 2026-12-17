@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iti"]={"itim":[71125],"iti":[72215],"itikar":[611321,187294,1002,30,88,75]};

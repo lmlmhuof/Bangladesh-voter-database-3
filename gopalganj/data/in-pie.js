@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pie"]={"pieses":[194423,1400]};

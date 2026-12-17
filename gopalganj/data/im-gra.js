@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gra"]={"grant":[708952,232436],"granti":[731438,54343,30723],"grantoda":[1062137]};

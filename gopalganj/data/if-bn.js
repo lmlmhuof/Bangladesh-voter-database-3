@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bn"]={"bn":[187982,517398,258]};

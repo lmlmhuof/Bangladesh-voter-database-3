@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mem"]={"memerej":[96737],"memorej":[148538],"membar":[425554,210018,82394,291303],"membor":[867218,190208]};

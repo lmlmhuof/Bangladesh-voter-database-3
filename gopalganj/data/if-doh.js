@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doh"]={"doha":[199261,87392,492,72710,475747],"dohari":[515795],"dohok":[521139],"dohimudin":[623426],"dohimodin":[623428,237606]};

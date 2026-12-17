@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tja"]={"tjapo":[149591],"tjabol":[659844],"tjaboli":[709200,241294,16,214,17728],"tjabo":[827658],"tjapa":[862709],"tjabola":[950495]};

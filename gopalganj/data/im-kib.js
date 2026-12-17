@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kib"]={"kiboron":[47875,477573],"kiboriya":[111510,80,851,105451,61625,8575,348381,998,11,111969,416,124039],"kibota":[183322,362833],"kiburun":[241866],"kibatun":[257741],"kiborononesa":[307147],"kiboraj":[550514]};

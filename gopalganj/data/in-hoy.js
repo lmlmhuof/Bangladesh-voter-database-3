@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hoy"]={"hoyet":[332525],"hoya":[838491],"hoyodar":[888177,107731],"hoyorot":[889058]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dki"]={"dkiram":[7126,743755,5080,138467]};
